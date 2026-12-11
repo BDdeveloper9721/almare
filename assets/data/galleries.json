@@ -1,0 +1,55 @@
+{
+  "brisa": [
+    "brisa-0.webp",
+    "brisa-1.webp",
+    "brisa-2.webp",
+    "brisa-3.webp",
+    "brisa-4.webp",
+    "brisa-5.webp"
+  ],
+  "oliva": [
+    "oliva-0.webp",
+    "oliva-1.webp",
+    "oliva-2.webp",
+    "oliva-3.webp",
+    "oliva-4.webp"
+  ],
+  "serena": [
+    "serena-0.webp",
+    "serena-1.webp",
+    "serena-2.webp",
+    "serena-3.webp",
+    "serena-4.webp",
+    "serena-5.webp"
+  ],
+  "mirador": [
+    "mirador-0.webp",
+    "mirador-1.webp",
+    "mirador-2.webp",
+    "mirador-3.webp",
+    "mirador-4.webp",
+    "mirador-5.webp"
+  ],
+  "luz": [
+    "luz-0.webp",
+    "luz-1.webp",
+    "luz-2.webp",
+    "luz-3.webp",
+    "luz-4.webp",
+    "luz-5.webp"
+  ],
+  "alma": [
+    "alma-0.webp",
+    "alma-1.webp",
+    "alma-2.webp",
+    "alma-3.webp",
+    "alma-4.webp"
+  ],
+  "azahar": ["azahar-1.webp", "azahar-3.webp", "azahar-4.webp"],
+  "horizonte": [
+    "horizonte-0.webp",
+    "horizonte-2.webp",
+    "horizonte-3.webp",
+    "horizonte-4.webp"
+  ]
+}
